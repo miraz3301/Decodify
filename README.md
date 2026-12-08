@@ -1,6 +1,6 @@
 # Decodify
 
-A dual-polarity 2D puzzle-platformer built with Phaser 3 and TypeScript. Switch reality mid-jump between **Encrypted** and **Decoded** states, collect scattered **Key Shards** to unlock firewall gates, and breach all three stages of the Cipher Sector.
+A dual-polarity 2D puzzle-platformer built with Phaser 3 and TypeScript.  Switch reality mid-jump between **Encrypted** and **Decoded** states, collect scattered **Key Shards** to unlock firewall gates, and breach all three stages of the Cipher Sector.
 
 ---
 
